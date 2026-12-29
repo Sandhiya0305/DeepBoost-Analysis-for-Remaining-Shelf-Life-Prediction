@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "author": "SpoilSense AI",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 20,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": -90,
+      "left": 260,
+      "attrs": {
+        "temperature": "24",
+        "humidity": "55"
+      }
+    },
+    {
+      "type": "wokwi-ds18b20",
+      "id": "ds",
+      "top": 100,
+      "left": 260,
+      "attrs": {
+        "temperature": "4"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "ph",
+      "top": 260,
+      "left": 260,
+      "attrs": {
+        "value": "512"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:3V3",
+      "dht:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "dht:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:4",
+      "dht:SDA",
+      "green",
+      []
+    ],
+    [
+      "esp:3V3",
+      "ds:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "ds:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:5",
+      "ds:DQ",
+      "green",
+      []
+    ],
+    [
+      "esp:3V3",
+      "ph:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "ph:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:34",
+      "ph:SIG",
+      "green",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

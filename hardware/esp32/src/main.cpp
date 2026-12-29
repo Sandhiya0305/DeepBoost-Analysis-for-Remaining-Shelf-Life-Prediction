@@ -4,7 +4,11 @@
 #include <OneWire.h>
 #include <DallasTemperature.h>
 #include <DHTesp.h>
+#if __has_include("secrets.h")
 #include "secrets.h"
+#else
+#include "secrets.example.h"
+#endif
 
 static constexpr uint8_t DHT_PIN = 4;
 static constexpr uint8_t DS18B20_PIN = 5;
